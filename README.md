@@ -28,35 +28,6 @@ This project is a UI/UX design concept for an online store that allows users to 
 
 ---
 
-## 🖼️ Project Preview
-
-📁 Create a folder called `images` in this repository and upload your screenshots.
-
-Example structure:
-
-images/
-- home.png
-- products.png
-- cart.png
-- login.png
-
----
-
-## 📸 Screenshots
-
-### 🏠 Home Page
-![Home](images/home.png)
-
-### 🛍️ Products Page
-![Products](images/products.png)
-
-### 🛒 Cart Page
-![Cart](images/cart.png)
-
-### 🔐 Login Page
-![Login](images/login.png)
-
----
 
 ## 🎯 Note
 
