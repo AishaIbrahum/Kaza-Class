@@ -10,24 +10,48 @@ This project is a UI/UX design concept for an online store that allows users to 
 
 ---
 
-## 🛍️ Features
+## 🏠 Home Screens
 
-- Modern UI design
-- Product showcase layout
-- Shopping cart interface design
-- Login / Signup screens
+![Categories](images/home/Categories.jpeg)
+
+![Home 1](images/home/home1.jpeg)  
+![Home 2](images/home/home2.jpeg)  
+![Home 3](images/home/home3.jpeg)  
+![Home 4](images/home/home4.jpeg)  
+![Home 5](images/home/home5.jpeg)  
+![Home 6](images/home/home6.jpeg)
+
+---
+
+## 🛍️ Products
+
+![Products Page](images/products/products.jpeg)
+
+---
+
+## 🛒 Cart
+
+![Cart Page](images/products/cart.jpeg)
+
+---
+
+## ✨ Features
+
+- Modern UI design  
+- Product showcase layout  
+- Shopping cart interface design  
+- Login / Signup screens  
 - Responsive design concept (Mobile & Desktop)
 
 ---
 
 ## 🧰 Technologies Used
 
-- HTML (concept)
-- CSS (concept)
+- HTML (concept)  
+- CSS (concept)  
 - JavaScript (concept)
 
 ---
-
 
 ## 🎯 Note
 
