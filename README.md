@@ -12,11 +12,11 @@ This project is a UI/UX design concept for an online store that allows users to 
 
 ## 🏠 Home Screens
 
-![Categories](images/home/Categories.jpeg)
 
 ![Home 1](images/home/home1.jpeg)  
 ![Home 2](images/home/home2.jpeg)  
 ![Home 3](images/home/home3.jpeg)  
+
 ![Home 4](images/home/home4.jpeg)  
 ![Home 5](images/home/home5.jpeg)  
 ![Home 6](images/home/home6.jpeg)
@@ -25,6 +25,7 @@ This project is a UI/UX design concept for an online store that allows users to 
 
 ## 🛍️ Products
 
+![Categories](images/home/Categories.jpeg)
 ![Products Page](images/products/products.jpeg)
 
 ---
