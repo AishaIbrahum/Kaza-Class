@@ -12,27 +12,40 @@ This project is a UI/UX design concept for an online store that allows users to 
 
 ## 🏠 Home Screens
 
+<table>
+  <tr>
+    <td><img src="images/home/home1.jpeg" width="250"/></td>
+    <td><img src="images/home/home2.jpeg" width="250"/></td>
+    <td><img src="images/home/home3.jpeg" width="250"/></td>
+  </tr>
 
-![Home 1](images/home/home1.jpeg)  
-![Home 2](images/home/home2.jpeg)  
-![Home 3](images/home/home3.jpeg)  
+  <tr>
+    <td><img src="images/home/home6.jpeg" width="250"/></td>
+    <td><img src="images/home/home4.jpeg" width="250"/></td>
+    <td><img src="images/home/home5.jpeg" width="250"/></td>
+  </tr>
+</table>
 
-![Home 6](images/home/home6.jpeg)
-![Home 4](images/home/home4.jpeg)  
-
-![Home 5](images/home/home5.jpeg)  
 ---
 
 ## 🛍️ Products
 
-![Categories](images/home/Categories.jpeg)
-![Products Page](images/products/products.jpeg)
+<table>
+  <tr>
+    <td><img src="images/home/Categories.jpeg" width="350"/></td>
+    <td><img src="images/products/products.jpeg" width="350"/></td>
+  </tr>
+</table>
 
 ---
 
 ## 🛒 Cart
 
-![Cart Page](images/products/cart.jpeg)
+<table>
+  <tr>
+    <td><img src="images/products/cart.jpeg" width="350"/></td>
+  </tr>
+</table>
 
 ---
 
