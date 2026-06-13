@@ -18,9 +18,9 @@ This project is a UI/UX design concept for an online store that allows users to 
 ![Home 3](images/home/home3.jpeg)  
 
 ![Home 4](images/home/home4.jpeg)  
-![Home 5](images/home/home5.jpeg)  
-![Home 6](images/home/home6.jpeg)
 
+![Home 6](images/home/home6.jpeg)
+![Home 5](images/home/home5.jpeg)  
 ---
 
 ## 🛍️ Products
